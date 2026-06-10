@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:3000/api/hotspots?pageSize=2)",
+      "Bash(curl -s 'http://localhost:3000/api/hotspots?pageSize=2')",
+      "Bash(python3 -m json.tool)",
+      "Bash(mkdir -p /Users/xander/AIHotSpot/.claude/skills)",
+      "Bash(curl -s -H 'x-api-key: new1_e5d1cd32a0ef47f7ab8267d978448bd2' 'https://api.twitterapi.io/twitter/user/info?userName=elonmusk')",
+      "Bash(curl -s -H 'x-api-key: new1_e5d1cd32a0ef47f7ab8267d978448bd2' 'https://api.twitterapi.io/twitter/search?query=AI')",
+      "Bash(curl -s 'https://hacker-news.firebaseio.com/v0/topstories.json')",
+      "Bash(python3 -c \"import json,sys; data=json.load\\(sys.stdin\\); print\\(f'HN Top Stories: {len\\(data\\)} IDs'\\); print\\(data[:5]\\)\")",
+      "Bash(curl -s 'https://www.reddit.com/r/all/hot.json?limit=3' -H 'User-Agent: AIHotSpot/1.0')",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s -H 'x-api-key: new1_e5d1cd32a0ef47f7ab8267d978448bd2' 'https://api.twitterapi.io/twitter/tweets/latest?userName=elonmusk')",
+      "Bash(curl -s -H 'x-api-key: new1_e5d1cd32a0ef47f7ab8267d978448bd2' 'https://api.twitterapi.io/twitter/tweets?userName=elonmusk&limit=2')",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d, indent=2\\)[:400]\\)\")",
+      "Bash(curl -s -H 'x-api-key: new1_e5d1cd32a0ef47f7ab8267d978448bd2' 'https://api.twitterapi.io/twitter/tweet/advanced_search?queryType=Top&query=AI')",
+      "Bash(curl -s 'https://hacker-news.firebaseio.com/v0/item/48458890.json')"
+    ],
+    "additionalDirectories": [
+      "/Users/xander/AIHotSpot/.claude"
+    ]
+  }
+}

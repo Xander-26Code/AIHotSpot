@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --eslint --app --src-dir --import-alias \"@/*\" --no-tailwind --no-turbopack --yes)",
+      "Bash(cd /tmp/aihotspot-temp && ls -la)",
+      "Read(//private/tmp/aihotspot-temp/**)",
+      "Bash(cp -r /tmp/aihotspot-temp/. /Users/xander/AIHotSpot/)",
+      "Bash(rm -rf /tmp/aihotspot-temp)",
+      "Bash(npm install *)",
+      "Bash(npx panda *)",
+      "Bash(rm /Users/xander/AIHotSpot/postcss.config.cjs 2>/dev/null; echo \"done\")"
+    ],
+    "additionalDirectories": [
+      "/Users/xander/AIHotSpot"
+    ]
+  }
+}
