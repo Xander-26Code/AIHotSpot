@@ -1,56 +1,27 @@
 "use client";
 
 import { css } from "@/styled-system/css";
-import {
-  MessageCircle,
-  NotebookText,
-  Hash,
-  MessageSquare,
-  GitBranch,
-  Terminal,
-} from "lucide-react";
+import { MessageCircle, NotebookText, Hash, MessageSquare, GitBranch, Terminal } from "lucide-react";
 import type { Platform } from "@/types";
-import { getPlatformColor } from "@/lib/platforms";
 
 const iconMap: Record<Platform, typeof MessageCircle> = {
-  weibo: MessageCircle,
-  zhihu: NotebookText,
-  twitter: Hash,
-  reddit: MessageSquare,
-  github: GitBranch,
-  hackernews: Terminal,
+  weibo: MessageCircle, zhihu: NotebookText, twitter: Hash,
+  reddit: MessageSquare, github: GitBranch, hackernews: Terminal,
 };
-
 const labelMap: Record<Platform, string> = {
-  weibo: "微博",
-  zhihu: "知乎",
-  twitter: "Twitter",
-  reddit: "Reddit",
-  github: "GitHub",
-  hackernews: "HN",
+  weibo: "WB", zhihu: "ZH", twitter: "X", reddit: "RD", github: "GH", hackernews: "HN",
+};
+const colorMap: Record<Platform, string> = {
+  weibo: "#E6162D", zhihu: "#0084FF", twitter: "#8B949E",
+  reddit: "#FF4500", github: "#8B949E", hackernews: "#FF6600",
 };
 
-interface PlatformIconProps {
-  platform: Platform;
-  size?: number;
-  showLabel?: boolean;
-}
-
-export function PlatformIcon({ platform, size = 16, showLabel = false }: PlatformIconProps) {
-  const color = getPlatformColor(platform);
+export function PlatformIcon({ platform, size = 14, showLabel = false }: { platform: Platform; size?: number; showLabel?: boolean }) {
   const Icon = iconMap[platform];
-
   return (
-    <span
-      className={css({ display: "inline-flex", alignItems: "center", gap: 1 })}
-      style={{ color }}
-    >
+    <span className={css({ display: "inline-flex", alignItems: "center", gap: 1 })} style={{ color: colorMap[platform] }}>
       <Icon size={size} />
-      {showLabel && (
-        <span className={css({ fontSize: "xs", fontWeight: 500 })}>
-          {labelMap[platform]}
-        </span>
-      )}
+      {showLabel && <span className={css({ fontSize: "2xs", fontFamily: "mono", fontWeight: 500 })}>{labelMap[platform]}</span>}
     </span>
   );
 }

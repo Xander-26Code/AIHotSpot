@@ -1,42 +1,24 @@
 @layer reset, base, tokens, recipes, utilities;
 
-/* Constellation — AIHotSpot Global Styles */
-/* Panda CSS layers handle reset/base/tokens/recipes/utilities */
+/* HOTSPOT · Terminal Green HUD Theme */
 
-/* Custom scrollbar for Constellation theme */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #050505; }
+::-webkit-scrollbar-thumb { background: rgba(0, 255, 65, 0.15); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0, 255, 65, 0.3); }
+
+::selection { background: rgba(0, 255, 65, 0.18); color: #E6EDF3; }
+
+html, body {
+  background: #050505;
+  color: #E6EDF3;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-::-webkit-scrollbar-track {
-  background: #0a0a1a;
-}
-
-::-webkit-scrollbar-thumb {
-  background: rgba(0, 240, 255, 0.2);
-  border-radius: 3px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(0, 240, 255, 0.4);
-}
-
-/* Selection color */
-::selection {
-  background: rgba(0, 240, 255, 0.2);
-  color: #e2e8f0;
-}
-
-/* Animated mesh background */
-.bg-mesh {
-  background-image:
-    radial-gradient(ellipse at 20% 50%, rgba(0, 240, 255, 0.05) 0%, transparent 50%),
-    radial-gradient(ellipse at 80% 20%, rgba(168, 85, 247, 0.05) 0%, transparent 50%),
-    radial-gradient(ellipse at 50% 80%, rgba(0, 240, 255, 0.03) 0%, transparent 50%);
-}
-
-/* Smooth theme transitions */
-html {
-  transition: background-color 0.3s ease, color 0.3s ease;
+/* Smooth focus ring */
+*:focus-visible {
+  outline: 1px solid rgba(0, 255, 65, 0.4);
+  outline-offset: 2px;
 }
